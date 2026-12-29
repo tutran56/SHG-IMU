@@ -4,8 +4,6 @@ Official implementation and dataset for the paper:
 
 **Personalized IMU Gesture Recognition for Smart Homes: A New Dataset and Adaptive Few-Shot Learning**
 
-## English
-
 ### Dataset
 
 SHG-IMU is a wrist-worn IMU gesture dataset designed for personalized smart home control and background rejection.
